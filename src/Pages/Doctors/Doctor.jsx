@@ -1,6 +1,8 @@
+import { Link } from "react-router-dom";
+
 /* eslint-disable react/prop-types */
 const Doctor = ({ doctor }) => {
-  const { image, name, qualification, specialist } = doctor;
+  const { image, name, qualification, specialist,id } = doctor;
 //   console.log(doctor);
   return (
 
@@ -18,9 +20,11 @@ const Doctor = ({ doctor }) => {
             <p>{specialist}</p>
             <p>({qualification})</p>
         </div>
+        <Link to={`${id}`}>
         <div className="w-full">
             <button className="btn btn-primary w-full">See Details</button>
         </div>
+        </Link>
       </div>
     </div>
   );

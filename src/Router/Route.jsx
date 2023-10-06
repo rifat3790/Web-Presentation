@@ -17,7 +17,8 @@ const route = createBrowserRouter([
             },
             {
                 path: '/doctors',
-                element: <Doctors></Doctors>
+                element: <Doctors></Doctors>,
+                loader: () => fetch('/doctors.json'),
             },
             {
                 path: '/about',

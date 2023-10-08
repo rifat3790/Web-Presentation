@@ -2,15 +2,17 @@ import { useContext } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import { AuthContext } from "../../Provider/AuthProvider";
 import swal from 'sweetalert';
+import { FcGoogle } from 'react-icons/fc';
 
 /* eslint-disable react/no-unescaped-entities */
 const Login = () => {
 
 
-  const {signIn} = useContext(AuthContext);
+  const {signIn, googleSignIn} = useContext(AuthContext);
   const location = useLocation();
   const navigate = useNavigate();
-  console.log(location);
+  // console.log(location);
+
 
 
   const handleLogin= (e) => {
@@ -35,6 +37,20 @@ const Login = () => {
     })
 
   };
+
+
+  const handleGoogleSignIn = () => {
+    googleSignIn()
+    .then(result => {
+      swal("Success!", "Login successful", "success");
+      console.log(result.user);
+      navigate(location?.state ? location.state: '/')
+    })
+    .catch(error =>{
+      swal("Error", error.message, "error");
+      console.error(error.message, "error");
+    })
+  }
 
   return (
     <div className="">
@@ -66,12 +82,15 @@ const Login = () => {
         </div>
         <div className="form-control mt-6">
           <button className="btn btn-primary">Login</button>
-          <hr className="mt-3" />
+          
           <h2 className="text-xl text-center font-medium">Or</h2>
           <hr />
-          <button className="mt-3 btn btn-success">Google</button>
         </div>
       </form>
+      <div className="flex justify-center">
+      
+          <button onClick={handleGoogleSignIn} className="mt-3 btn btn-success"><FcGoogle></FcGoogle>Sign in with Google</button>
+      </div>
       <p>Don't have an account? please <Link className="font-bold text-blue-600" to="/register">Register</Link></p>
     </div>
   </div>

@@ -8,6 +8,7 @@ import Login from './../Pages/Login/Login';
 import Register from "../Pages/Register/Register";
 import DoctorsDetais from "../Components/DoctorsDetails/DoctorsDetais";
 import EventDetails from "../Components/Header/Evens/EventDetails";
+import PrivateRoute from "./PrivateRoute";
 
 
 const route = createBrowserRouter([
@@ -48,7 +49,7 @@ const route = createBrowserRouter([
             },
             {
                 path: '/event/:id',
-                element: <EventDetails></EventDetails>,
+                element: <PrivateRoute><EventDetails></EventDetails></PrivateRoute>,
                 loader: () => fetch('/events.json')
             }
         ]

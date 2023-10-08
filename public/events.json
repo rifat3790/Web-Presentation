@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "event_name": "Holistic Health Expo",
+    "date": "2023-11-15",
+    "location": "Wellness Center, Cityville",
+    "description": "Join us for a day of holistic wellness with yoga workshops, nutrition seminars, and holistic health practitioners.",
+    "organizer": {
+      "name": "City Wellness Collective",
+      "price": 25
+    },
+    "registration_link": "https://example.com/holistic-expo",
+    "image": "https://i.ibb.co/tXk9Q9G/1-Hostalic-health.jpg"
+  },
+  {
+    "id": 2,
+    "event_name": "Yoga and Meditation Retreat",
+    "date": "2023-09-25",
+    "location": "Tranquil Peaks Resort, Mountainville",
+    "description": "Escape to the serene mountains for a weekend of yoga, meditation, and relaxation surrounded by nature.",
+    "organizer": {
+      "name": "Mountain Bliss Yoga Retreats",
+      "price": 150
+    },
+    "registration_link": "https://example.com/yoga-retreat",
+    "image": "https://i.ibb.co/1JH92rD/2-yoga.jpg"
+  },
+  {
+    "id": 3,
+    "event_name": "Wellness and Nutrition Workshop",
+    "date": "2023-10-07",
+    "location": "Community Center, Fitnesstown",
+    "description": "Learn about wellness and nutrition from expert speakers, and enjoy healthy cooking demonstrations.",
+    "organizer": {
+      "name": "Fitnesstown Events",
+      "price": 30
+    },
+    "registration_link": "https://example.com/wellness-workshop",
+    "image": "https://i.ibb.co/R0Xdb8Q/3-Nutrition-seminars.webp"
+  },
+  {
+    "id": 4,
+    "event_name": "Mindful Meditation Seminar",
+    "date": "2023-12-02",
+    "location": "Zen Harmony Studio, Serenityville",
+    "description": "Discover the benefits of mindfulness meditation in reducing stress and promoting mental well-being.",
+    "organizer": {
+      "name": "Zen Harmony Studio",
+      "price": 20
+    },
+    "registration_link": "https://example.com/meditation-seminar",
+    "image": "https://i.ibb.co/x653B2d/4-mindfulness.jpg"
+  },
+  {
+    "id": 5,
+    "event_name": "Healthy Cooking Class",
+    "date": "2023-11-08",
+    "location": "Culinary Delights Kitchen, Foodtown",
+    "description": "Join our cooking class and learn to prepare delicious and nutritious meals for a healthier lifestyle.",
+    "organizer": {
+      "name": "Culinary Delights Kitchen",
+      "price": 40
+    },
+    "registration_link": "https://example.com/cooking-class",
+    "image": "https://i.ibb.co/FVqZQpS/5-health-cooking-class.webp"
+  },
+  {
+    "id": 6,
+    "event_name": "Holistic Wellness Fair",
+    "date": "2023-10-20",
+    "location": "Tranquil Resort, Serenity Springs",
+    "description": "Indulge in a weekend of relaxation, spa treatments, and wellness workshops at our luxurious spa and resort.",
+    "organizer": {
+      "name": "Tranquil Oasis Spa & Resort",
+      "price": 60
+    },
+    "registration_link": "https://example.com/wellness-fair",
+    "image": "https://i.ibb.co/zNPdtjc/6-holistic.webp"
+  }
+]

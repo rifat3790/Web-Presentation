@@ -7,6 +7,7 @@ import Contact from "../Pages/Contact/Contact";
 import Login from './../Pages/Login/Login';
 import Register from "../Pages/Register/Register";
 import DoctorsDetais from "../Components/DoctorsDetails/DoctorsDetais";
+import EventDetails from "../Components/Header/Evens/EventDetails";
 
 
 const route = createBrowserRouter([
@@ -16,7 +17,8 @@ const route = createBrowserRouter([
         children: [
             {
                 path: '/',
-                element: <Home></Home>
+                element: <Home></Home>,
+                loader: () => fetch('/events.json')
             },
             {
                 path: '/doctors',
@@ -43,6 +45,11 @@ const route = createBrowserRouter([
                 path: 'doctors/:id',
                 element: <DoctorsDetais></DoctorsDetais>,
                 loader: () => fetch('/doctors.json')
+            },
+            {
+                path: '/event/:id',
+                element: <EventDetails></EventDetails>,
+                loader: () => fetch('/events.json')
             }
         ]
     }

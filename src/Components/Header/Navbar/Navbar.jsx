@@ -1,6 +1,17 @@
+import { useContext } from "react";
 import { Link, NavLink } from "react-router-dom";
+import { AuthContext } from "../../../Provider/AuthProvider";
 
 const Navbar = () => {
+
+  const {user, logout} = useContext(AuthContext);
+
+  const handleSignOut = () => {
+    logout()
+    .then()
+    .catch(error => console.log(error))
+  };
+
   const navLink = (
     <>
       <li>
@@ -69,7 +80,7 @@ const Navbar = () => {
           </label>
           <ul
             tabIndex={0}
-            className="menu menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52"
+            className="menu-sm dropdown-content mt-3 z-[1] p-2 shadow bg-base-100 rounded-box w-52"
           >
             {navLink}
           </ul>
@@ -77,12 +88,18 @@ const Navbar = () => {
         <Link to='/' className="btn btn-ghost normal-case text-xl text-green-600">Green Hospital</Link>
       </div>
       <div className="navbar-center hidden lg:flex">
-        <ul className="menu menu-horizontal px-1">
+        <ul className="gap-4 menu-horizontal px-1">
             {navLink}
         </ul>
       </div>
       <div className="navbar-end">
-        <Link to="/login"><button className="btn btn-secondary">Login</button></Link>
+        {
+          user ? 
+          <button onClick={handleSignOut} className="btn btn-secondary">Sign Out</button>
+          :
+          <Link to="/login"><button className="btn btn-secondary">Login</button></Link>
+        }
+        
       </div>
     </div>
   );

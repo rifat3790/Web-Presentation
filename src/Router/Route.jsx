@@ -9,6 +9,7 @@ import Register from "../Pages/Register/Register";
 import DoctorsDetais from "../Components/DoctorsDetails/DoctorsDetais";
 import EventDetails from "../Components/Header/Evens/EventDetails";
 import PrivateRoute from "./PrivateRoute";
+import EventRegistration from "../Components/Header/Evens/EventRegistration";
 
 
 const route = createBrowserRouter([
@@ -44,13 +45,17 @@ const route = createBrowserRouter([
             },
             {
                 path: 'doctors/:id',
-                element: <DoctorsDetais></DoctorsDetais>,
+                element: <PrivateRoute><DoctorsDetais></DoctorsDetais></PrivateRoute>,
                 loader: () => fetch('/doctors.json')
             },
             {
                 path: '/event/:id',
                 element: <PrivateRoute><EventDetails></EventDetails></PrivateRoute>,
                 loader: () => fetch('/events.json')
+            },
+            {
+                path: '/event-registration',
+                element:<PrivateRoute><EventRegistration></EventRegistration></PrivateRoute>
             }
         ]
     }

@@ -1,12 +1,16 @@
 import { useContext } from "react";
-import { Link } from "react-router-dom";
+import { Link, useLocation, useNavigate } from "react-router-dom";
 import { AuthContext } from "../../Provider/AuthProvider";
+import swal from 'sweetalert';
 
 /* eslint-disable react/no-unescaped-entities */
 const Login = () => {
 
 
   const {signIn} = useContext(AuthContext);
+  const location = useLocation();
+  const navigate = useNavigate();
+  console.log(location);
 
 
   const handleLogin= (e) => {
@@ -20,9 +24,13 @@ const Login = () => {
     console.log(email, password);
     signIn(email, password)
     .then(result => {
+      swal("Success!", "Login successful", "success");
       console.log(result.user);
+
+      navigate(location?.state ? location.state: '/')
     })
     .catch(error =>{
+      swal("Error", error.message, "error");
       console.error(error);
     })
 

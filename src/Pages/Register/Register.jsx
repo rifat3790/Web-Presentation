@@ -1,6 +1,7 @@
 import { useContext } from "react";
 import { Link } from "react-router-dom";
 import { AuthContext } from "../../Provider/AuthProvider";
+import swal from 'sweetalert';
 
 const Register = () => {
 
@@ -22,9 +23,11 @@ const Register = () => {
 
     createUser(email, password)
     .then(result => {
+      swal("Success!", "Your Registration successful.", "success");
       console.log(result.user);
     })
     .catch(error => {
+      swal("Error", error.message, "error");
       console.error(error.message);
     })
 

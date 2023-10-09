@@ -5,10 +5,10 @@ const Footer = () => {
         <footer className="footer p-10 bg-base-300 text-base-content">
   <nav>
     <header className="footer-title">Our Services</header> 
-    <a className="link link-hover">Branding</a> 
-    <a className="link link-hover">Design</a> 
-    <a className="link link-hover">Marketing</a> 
-    <a className="link link-hover">Advertisement</a>
+    <a className="link link-hover">Holistic Health Expo</a> 
+    <a className="link link-hover">Yoga and Meditation Retreat</a> 
+    <a className="link link-hover">Wellness and Nutrition Workshop</a> 
+    <a className="link link-hover">Healthy Cooking Class</a>
   </nav> 
   <nav>
     <header className="footer-title">Quick Access</header> 

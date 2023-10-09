@@ -18,6 +18,27 @@ const Register = () => {
     const email = form.get('email');
     const password = form.get('password');
 
+    if (password.length < 6) {
+      swal("Error", "Password must be at least 6 characters long.", "error");
+      return;
+    }
+  
+    const uppercaseRegex = /[A-Z]/;
+  
+    if (!uppercaseRegex.test(password)) {
+      swal("Error", "Password must not contain any uppercase letters.", "error");
+      return;
+    }
+  
+    const specialCharRegex = /[^A-Za-z0-9]/;
+  
+
+    if (!specialCharRegex.test(password)) {
+      swal("Error", "Password must not contain any special characters.", "error");
+      return;
+    }
+  
+
     console.log(password);
     console.log(email, name, photo);
 

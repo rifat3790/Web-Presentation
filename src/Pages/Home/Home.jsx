@@ -12,11 +12,11 @@ const Home = () => {
 
   return (
     <div className="mt-10">
-      <div className="">
+      <div className="container mx-auto">
         <Banner></Banner>
       </div>
 
-      <div className="mt-20">
+      <div className="container mx-auto mt-20">
         <h1 className="mb-10 text-5xl text-center font-bold">Our Services</h1>
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
           {events?.map((event) => (
@@ -25,12 +25,12 @@ const Home = () => {
         </div>
       </div>
 
-      <div className="my-20">
+      <div className="container mx-auto my-20">
       <MeetTeam></MeetTeam>
       </div>
 
       {/* Faq */}
-      <div className="mt-20">
+      <div className="container mx-auto mt-20">
         <h1 className="text-5xl text-center font-bold">Frequently Asked <span className="text-[#E76F51]">Questions</span></h1>
       <div className="mt-20 flex flex-col lg:flex-row">
         <div className="flex-1">

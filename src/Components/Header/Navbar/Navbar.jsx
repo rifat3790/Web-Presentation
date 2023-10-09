@@ -95,12 +95,22 @@ const Navbar = () => {
       <div className="navbar-end gap-2">
         {
           user ? 
+          <>
+          <div className="hidden sm:block">
+          {
+            user.displayName
+          }
+          </div>
+          <img style={{width:'50px', height:'50px', borderRadius:'50%'}} src={user.photoURL} alt="" />
           <button onClick={handleSignOut} className="btn btn-secondary">Sign Out</button>
+          </>
           :
           <Link to="/login"><button className="btn btn-secondary">Login</button></Link>
         }
 
+        <div className="hidden sm:block">
         <Link to="/register"><button className="btn btn-primary">Register</button></Link>
+        </div>
         
       </div>
     </div>

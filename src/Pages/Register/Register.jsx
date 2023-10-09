@@ -5,7 +5,7 @@ import swal from 'sweetalert';
 
 const Register = () => {
 
-  const {createUser} = useContext(AuthContext);
+  const {createUser, updateUserProfile} = useContext(AuthContext);
 
 
   const handleRegister= (e) => {
@@ -45,7 +45,10 @@ const Register = () => {
     createUser(email, password)
     .then(result => {
       swal("Success!", "Your Registration successful.", "success");
-      console.log(result.user);
+      const userInfo = {displayName: name, photoURL: photo};
+      updateUserProfile(userInfo)
+      .then(() => {console.log('profile updated successfully')})
+      .catch(err => console.error('error while update user profile',err));
     })
     .catch(error => {
       swal("Error", error.message, "error");

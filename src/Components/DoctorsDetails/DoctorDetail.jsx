@@ -32,6 +32,7 @@ const DoctorDetail = ({ card }) => {
           </p>
           <p className="font-bold">Consultation Fee: ${fee} + 5% Vat</p>
           <p>Total Experience: {experience}+ years.</p>
+          <div>
           <a className="inline-block" href="#">
             <button
               className="flex select-none items-center gap-2 rounded-lg py-3 px-6 text-center align-middle font-sans text-xs font-bold uppercase text-pink-500 transition-all hover:bg-pink-500/10 active:bg-pink-500/30 disabled:pointer-events-none disabled:opacity-50 disabled:shadow-none"
@@ -75,6 +76,7 @@ const DoctorDetail = ({ card }) => {
               </svg>
             </button>
           </a>
+          </div>
         </div>
       </div>
     </div>

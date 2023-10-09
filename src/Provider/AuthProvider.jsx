@@ -1,6 +1,6 @@
 /* eslint-disable react/prop-types */
 import { createContext, useEffect, useState } from "react";
-import { GoogleAuthProvider, createUserWithEmailAndPassword, getAuth, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut } from "firebase/auth";
+import { GoogleAuthProvider, createUserWithEmailAndPassword, getAuth, onAuthStateChanged, signInWithEmailAndPassword, signInWithPopup, signOut, updateProfile } from "firebase/auth";
 import app from "../Firebase/firebase.config";
 
 export const AuthContext = createContext(null);
@@ -34,6 +34,10 @@ const AuthProvider = ({children}) => {
         return signOut(auth);
     }
 
+
+    const updateUserProfile = (userInfo) => {
+        return updateProfile(auth.currentUser, userInfo);
+    }
     useEffect(()=>{
         const unSubscribe = onAuthStateChanged(auth, currentUser =>{
             console.log("user in the auth state changed", currentUser);
@@ -53,7 +57,8 @@ const AuthProvider = ({children}) => {
         createUser,
         logout,
         signIn,
-        googleSignIn
+        googleSignIn,
+        updateUserProfile
     }
 
 

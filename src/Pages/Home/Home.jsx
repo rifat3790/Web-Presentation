@@ -4,6 +4,7 @@ import { useLoaderData } from "react-router-dom";
 import Banner from "../../Components/Header/Banner/Banner";
 import EventCard from "../../Components/Header/Evens/EventCard";
 import faq from "../../assets/faq.png"
+import MeetTeam from "../../Components/Header/MeetTeam/MeetTeam";
 
 const Home = () => {
   const events = useLoaderData();
@@ -22,6 +23,10 @@ const Home = () => {
             <EventCard key={event.id} event={event}></EventCard>
           ))}
         </div>
+      </div>
+
+      <div className="my-20">
+      <MeetTeam></MeetTeam>
       </div>
 
       {/* Faq */}
@@ -73,6 +78,9 @@ const Home = () => {
         </div>
       </div>
       </div>
+      {/* End */}
+      
+      
     </div>
   );
 };

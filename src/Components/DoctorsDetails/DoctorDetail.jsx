@@ -39,26 +39,7 @@ const DoctorDetail = ({ card }) => {
               type="button"
             >
               {/* Open the modal using document.getElementById('ID').showModal() method */}
-              <button
-                className=""
-                onClick={() => document.getElementById(id).showModal()}
-              >
-                Call For Appoint
-              </button>
-              <dialog id={id} className="modal">
-                <div className="modal-box">
-                  <h3 className="font-bold text-lg">{name}</h3>
-                  <p className="py-4">
-                    {specialist} ({qualification})
-                  </p>
-                  <div className="modal-action">
-                    <form method="dialog">
-                      {/* if there is a button in form, it will close the modal */}
-                      <button className="btn">Close</button>
-                    </form>
-                  </div>
-                </div>
-              </dialog>
+              Call for appoint
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 fill="none"

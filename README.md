@@ -1,5 +1,8 @@
 # Health and Wellness Events
 
+## Live link
+[Please click here to access Live link](https://health-fairs-664ee.web.app/)
+
 ## My Project Features
 
 - Educational Workshops and Seminars
@@ -10,6 +13,4 @@
 - Nutrition and Dietary Advice
 - Health Exhibitors and Vendors
 
-## Code and Live link
-[Please click here to access Live link](https://health-fairs-664ee.web.app/)
-[Please click here to access the code](https://github.com/programming-hero-web-course-4/b8a9-event-management-rifat3790)
+

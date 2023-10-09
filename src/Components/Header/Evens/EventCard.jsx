@@ -8,7 +8,7 @@ const EventCard = ({ event }) => {
 
 //   console.log(event);
   return (
-    <div className="card bg-base-100 shadow-xl">
+    <div className="card bg-base-100 shadow-xl" data-aos="fade-right">
       <figure>
         <img className="h-[228px] w-full"
           src={image}

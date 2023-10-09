@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 const Banner = () => {
   return (
     <div
+    data-aos="fade-right"
       className="hero min-h-screen"
       style={{
         backgroundImage:

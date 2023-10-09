@@ -6,7 +6,7 @@ const Doctor = ({ doctor }) => {
 //   console.log(doctor);
   return (
 
-    <div className="card bg-base-100 shadow-xl">
+    <div data-aos="fade-right" className="card bg-base-100 shadow-xl">
       <figure className="">
         <img
           src={image}

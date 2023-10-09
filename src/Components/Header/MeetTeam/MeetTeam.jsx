@@ -2,7 +2,8 @@ const MeetTeam = () => {
   return (
     <div>
       <div
-        className="hero min-h-[60vh]"
+      data-aos="fade-right"
+        className="hero min-h-[60vh] "
         style={{
           backgroundImage:
             "url(https://i.ibb.co/RYRCt79/meet.png)",

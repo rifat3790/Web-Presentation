@@ -30,7 +30,7 @@ const Home = () => {
       </div>
 
       {/* Faq */}
-      <div className="container mx-auto mt-20">
+      <div data-aos="fade-right" className="container mx-auto mt-20 mb-20">
         <h1 className="text-5xl text-center font-bold">Frequently Asked <span className="text-[#E76F51]">Questions</span></h1>
       <div className="mt-20 flex flex-col lg:flex-row">
         <div className="flex-1">

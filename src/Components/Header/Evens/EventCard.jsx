@@ -1,11 +1,10 @@
 /* eslint-disable react/prop-types */
-import { CiLocationOn } from 'react-icons/ci';
-import { BsCalendar2DateFill } from 'react-icons/bs';
 import { Link } from 'react-router-dom';
 
 
 const EventCard = ({ event }) => {
-  const { event_name, date, location, image, id } = event;
+  const { event_name, image, id, short_description, organizer } = event;
+  console.log(event);
 
 //   console.log(event);
   return (
@@ -18,10 +17,17 @@ const EventCard = ({ event }) => {
       </figure>
       <div className="card-body">
         <h2 className="card-title">{event_name}</h2>
-        <div className="">
-            <p className='flex items-center gap-2'><BsCalendar2DateFill></BsCalendar2DateFill> {date}</p>
-            <p className='flex items-center gap-2'><CiLocationOn></CiLocationOn> {location}</p>
+        <div>
+          <p className='font-medium'>
+            <small>Booking Price: ${organizer.price}</small>
+          </p>
         </div>
+        <div>
+          <p>
+            <small>{short_description}</small>
+          </p>
+        </div>
+        
         <Link to={`/event/${id}`}>
         <div className="w-full">
             <button className="btn btn-secondary w-full">See Details</button>

@@ -10,12 +10,14 @@ import DoctorsDetais from "../Components/DoctorsDetails/DoctorsDetais";
 import EventDetails from "../Components/Header/Evens/EventDetails";
 import PrivateRoute from "./PrivateRoute";
 import EventRegistration from "../Components/Header/Evens/EventRegistration";
+import ErrorPage from "../Pages/ErrorPage/ErrorPage";
 
 
 const route = createBrowserRouter([
     {
         path: '/',
         element: <MainLayout></MainLayout>,
+        errorElement: <ErrorPage></ErrorPage>,
         children: [
             {
                 path: '/',

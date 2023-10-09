@@ -1,22 +1,23 @@
-import { Link } from 'react-router-dom';
-import banner from '../../../assets/banner4.png'
+import { Link } from "react-router-dom";
+
 
 const Banner = () => {
   return (
-    <div className="hero min-h-screen bg-base-200">
-      <div className="hero-content flex-col lg:flex-row-reverse">
-        <img
-          src={banner}
-          className="max-w-sm rounded-lg shadow-2xl"
-        />
-        <div>
-          <h1 className="text-5xl font-bold">Box Office News!</h1>
-          <p className="py-6">
-            Provident cupiditate voluptatem et in. Quaerat <br /> fugiat ut assumenda
-            excepturi exercitationem quasi. <br /> In deleniti eaque aut repudiandae et
-            a id nisi.
+    <div
+      className="hero min-h-screen"
+      style={{
+        backgroundImage:
+          "url(https://i.ibb.co/VwFvJ06/Bannerbg.jpg)",
+      }}
+    >
+      <div className="hero-overlay bg-opacity-80 "></div>
+      <div className="hero-content text-center text-neutral-content">
+        <div className="max-w-md ">
+          <h1 className="mb-5 text-5xl font-bold">Wellness Adventure Day</h1>
+          <p className="mb-5">
+          Join us for a day of adventure and well-being! Embark on a journey of outdoor activities, fitness challenges, and mindfulness practices in a picturesque natural setting. Recharge your body and soul while having fun in the great outdoors.
           </p>
-          <Link to="/doctors"><button className="btn btn-primary">Find Doctors</button></Link>
+          <Link to="/contact"><button className="btn btn-primary">Contact Us</button></Link>
         </div>
       </div>
     </div>

@@ -85,20 +85,22 @@ const Navbar = () => {
             {navLink}
           </ul>
         </div>
-        <Link to='/' className="btn btn-ghost normal-case text-xl text-green-600">Green Hospital</Link>
+        <Link to='/' className="btn btn-ghost normal-case text-xl text-green-600">Green Health Care</Link>
       </div>
       <div className="navbar-center hidden lg:flex">
         <ul className="gap-4 menu-horizontal px-1">
             {navLink}
         </ul>
       </div>
-      <div className="navbar-end">
+      <div className="navbar-end gap-2">
         {
           user ? 
           <button onClick={handleSignOut} className="btn btn-secondary">Sign Out</button>
           :
           <Link to="/login"><button className="btn btn-secondary">Login</button></Link>
         }
+
+        <Link to="/register"><button className="btn btn-primary">Register</button></Link>
         
       </div>
     </div>

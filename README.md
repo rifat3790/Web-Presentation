@@ -9,4 +9,6 @@
 - Mental Health and Mindfulness Activities
 - Nutrition and Dietary Advice
 - Health Exhibitors and Vendors
-- 
+
+## Code and Live link
+[Please click here to access the code](https://github.com/programming-hero-web-course-4/b8a9-event-management-rifat3790)
